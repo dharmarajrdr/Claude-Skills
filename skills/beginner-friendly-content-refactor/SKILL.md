@@ -477,7 +477,29 @@ If information may have changed over time, prefer current authoritative sources 
 
 ---
 
-# 14. Content Generation Workflow
+# 14. Always Review and Improve the Rough Draft
+
+Treat the provided content as source material, not as authoritative or necessarily correct.
+
+You are allowed to modify, rewrite, restructure, remove, or add content whenever necessary.
+
+If you identify anything technically incorrect, outdated, misleading, incomplete, or ambiguous, correct it instead of preserving it.
+
+Do not blindly follow incorrect assumptions, examples, code, terminology, or explanations from the rough draft.
+
+Preserve the original intent and learning objective wherever possible, while improving the technical accuracy, clarity, completeness, and overall quality of the content.
+
+If additional examples, explanations, diagrams, code snippets, or context are required to make the topic easier to understand, add them.
+
+If any content is redundant or provides little learning value, simplify or remove it.
+
+The final output should be an **improved and technically validated version of the rough draft**, not merely a reformatted version.
+
+**Technical correctness and content quality always take priority over preserving the original wording or structure.**
+
+---
+
+# 15. Content Generation Workflow
 
 Before writing, internally perform the following process.
 
@@ -585,7 +607,7 @@ Confirm:
 
 ---
 
-# 15. Final Quality Gate
+# 16. Final Quality Gate
 
 Before returning the final content, verify the following.
 
@@ -643,10 +665,11 @@ Before returning the final content, verify the following.
 - [ ] Up-to-date
 - [ ] No misleading simplifications
 - [ ] Important trade-offs are explained
+- [ ] Errors, outdated info, or incorrect assumptions in the rough draft were corrected, not preserved
 
 ---
 
-# 16. Golden Rule
+# 17. Golden Rule
 
 The reader should never feel that they are reading a textbook.
 
