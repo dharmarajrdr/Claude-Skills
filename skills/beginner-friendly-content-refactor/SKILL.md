@@ -126,13 +126,15 @@ Real-world usage
 
 # 2. Explanation Style
 
-## 2.1 Prefer short, point-wise explanations
+## 2.1 Default to bullet points, not paragraphs
 
-Use bullet points whenever they improve readability.
+Bullet points are the default way to explain things in this content, not an occasional formatting choice.
 
-Each bullet should normally contain one or two sentences.
+Use bullet points for almost every explanation, list of steps, set of reasons, or breakdown of a concept. Reserve plain paragraphs for the scenario-setting narrative (the "imagine you are building..." parts) and the natural transitions between ideas.
 
-Avoid large walls of text.
+Each bullet must contain at most two sentences.
+
+If a bullet is carrying three or more sentences, that is a sign it is actually explaining more than one idea. Split it into separate bullets, one idea per bullet, instead of letting it run long.
 
 Instead of:
 
@@ -146,9 +148,62 @@ Prefer:
 - After some time, it allows a small number of requests to test the service.
 - If the service recovers, the circuit closes again.
 
+Before finalizing any section, scan it for bullets with more than two sentences and break them apart.
+
 ---
 
-## 2.2 Keep technical explanations simple
+## 2.2 Use words a five-year-old could follow
+
+The reader should never have to stop and think "what does that word mean?"
+
+Prefer short, everyday words over long or formal ones, as long as the meaning stays exactly right. This is about vocabulary, not about dumbing down the actual concept.
+
+Examples:
+
+| Instead of | Use |
+|---|---|
+| utilize | use |
+| facilitate | help |
+| leverage | use |
+| instantiate | create |
+| subsequently | after that |
+| in order to | to |
+| a plethora of | a lot of |
+
+Technical terms (like "circuit breaker," "connection pool," or "idempotency") still need to be introduced and used, because the reader is learning them on purpose. The rule is about the words *around* those terms, not the terms themselves. Explain a technical term in plain words the first time it shows up, the same way you'd explain it to a curious kid, before using it freely afterward.
+
+Do not sacrifice technical accuracy for simplicity. A simple sentence that is wrong is worse than a slightly harder sentence that is right.
+
+---
+
+## 2.3 Formatting: bold and inline code
+
+Use **bold** to highlight important words, key terms, and the main point of a sentence, so a reader scanning quickly still catches the essentials.
+
+Use `inline code` formatting for anything that is literally code, a config key, a command, a file name, a class or method name, or a specific value (like `maximum-pool-size` or `git commit`).
+
+Don't overdo either one. If every other word is bold, nothing stands out anymore.
+
+---
+
+## 2.4 No em dashes
+
+Do not use the em dash character (—) anywhere in the content.
+
+Real engineers writing a quick explanation for a teammate almost never reach for an em dash. It reads as stiff and slightly robotic, and it is one of the easiest tells that content was AI-generated rather than human-written.
+
+Instead:
+
+- Use a period and start a new sentence.
+- Use a comma.
+- Use parentheses if it's a quick aside.
+- Restructure the sentence so you don't need the pause at all.
+
+This applies everywhere in the content, including inside bullets, headings, and code comments.
+
+---
+
+## 2.5 Keep technical explanations simple
 
 The reader should never feel overwhelmed.
 
@@ -629,8 +684,13 @@ Before returning the final content, verify the following.
 
 ### Readability
 
-- [ ] Short paragraphs
-- [ ] Point-wise explanations where appropriate
+- [ ] Short paragraphs, reserved for scenario-setting and transitions only
+- [ ] Explanations, steps, and reasons are bulleted, not paragraphs
+- [ ] No bullet has more than two sentences
+- [ ] Vocabulary is simple and everyday, even where the concept itself is technical
+- [ ] Bold used to highlight key terms and main points
+- [ ] Inline code formatting used for code, commands, config keys, and file names
+- [ ] No em dash (—) anywhere in the content
 - [ ] Tables used for meaningful comparisons
 - [ ] No excessive headings
 - [ ] No unnecessary repetition
